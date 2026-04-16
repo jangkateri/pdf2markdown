@@ -1,0 +1,8 @@
+
+claude --append-system-prompt "Always provide precise, concise, and factually accurate technical information. Avoid unnecessary fluff."
+claude --dangerously-skip-permissions --append-system-prompt "Always provide precise, concise, and factually accurate technical information. Avoid unnecessary fluff."
+
+claude --add-dir /c/claude_training/excel_addin --add-dir /c/Users/JANG/Downloads/anthropics_github/claude-agent-sdk-demos --add-dir /c/Users/JANG/Downloads/anthropics_github/claude-agent-sdk-typescript --add-dir /c/Users/JANG/Downloads/anthropics_github/claude-agent-sdk-python --dangerously-skip-permissions --append-system-prompt "Always provide precise, concise, and factually accurate technical information. Avoid unnecessary fluff." --continue
+claude --disallowedTools "Edit, sed, Update"
+
+session name: save_session

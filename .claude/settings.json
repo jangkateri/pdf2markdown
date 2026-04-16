@@ -1,0 +1,6 @@
+{
+    "disallowedTools": ["sed", "Edit","Update"],
+    "permissions": {
+        "defaultMode": "bypassPermissions"
+    }
+}
